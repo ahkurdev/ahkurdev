@@ -62,6 +62,14 @@ Full-stack developer from **Lampung, Indonesia**, and an Informatics Engineering
 
 </div>
 
+## GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=ahkurdev&theme=discord&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub trophies" />
+
+</div>
+
 ## GitHub Stats
 
 <div align="center">
